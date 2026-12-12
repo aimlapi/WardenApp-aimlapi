@@ -382,6 +382,8 @@ class APIServiceManager {
             return AppConstants.defaultApiConfigurations["pollinations"]?.defaultModel ?? "openai"
         case "fireworks":
             return AppConstants.defaultApiConfigurations["fireworks"]?.defaultModel ?? "accounts/fireworks/models/deepseek-v3p1"
+        case "aimlapi":
+            return AppConstants.defaultApiConfigurations["aimlapi"]?.defaultModel ?? "openai/gpt-4.1-mini"
         case "perplexity":
             return "llama-3.1-sonar-small-128k-online"
         default:

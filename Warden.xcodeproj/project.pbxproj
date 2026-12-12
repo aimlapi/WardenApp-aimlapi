@@ -198,6 +198,7 @@
 		C4ADCE482F10D48F00325241 /* MenuBarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4ADCE472F10D48F00325241 /* MenuBarManager.swift */; };
 		C4D1E2F42F0652E300B80002 /* SSEStreamParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D1E2F32F0652E300B80001 /* SSEStreamParserTests.swift */; };
 		C4D1E2F62F0652E300B80004 /* OpenRouterWebSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D1E2F52F0652E300B80003 /* OpenRouterWebSearchTests.swift */; };
+		C4D1E2F82F0652E300B80006 /* AimlapiProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D1E2F72F0652E300B80005 /* AimlapiProviderTests.swift */; };
 		C4E5A0012F40000100E5A001 /* ExaModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E5A0022F40000100E5A002 /* ExaModels.swift */; };
 		C4E5A0032F40000100E5A003 /* WebSearchError.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E5A0042F40000100E5A004 /* WebSearchError.swift */; };
 		C4E5A0052F40000100E5A005 /* ExaSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E5A0062F40000100E5A006 /* ExaSearchService.swift */; };
@@ -440,6 +441,7 @@
 		C4ADCE472F10D48F00325241 /* MenuBarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarManager.swift; sourceTree = "<group>"; };
 		C4D1E2F32F0652E300B80001 /* SSEStreamParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSEStreamParserTests.swift; sourceTree = "<group>"; };
 		C4D1E2F52F0652E300B80003 /* OpenRouterWebSearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRouterWebSearchTests.swift; sourceTree = "<group>"; };
+		C4D1E2F72F0652E300B80005 /* AimlapiProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AimlapiProviderTests.swift; sourceTree = "<group>"; };
 		C4E5A0022F40000100E5A002 /* ExaModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExaModels.swift; sourceTree = "<group>"; };
 		C4E5A0042F40000100E5A004 /* WebSearchError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSearchError.swift; sourceTree = "<group>"; };
 		C4E5A0062F40000100E5A006 /* ExaSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExaSearchService.swift; sourceTree = "<group>"; };
@@ -845,6 +847,7 @@
 				4ABDBE6C29F86F5500661B2D /* ModelMetadataFormattingTests.swift */,
 				C4F1D0A32F5D123400ABCDE2 /* ReasoningEffortIntegrationTests.swift */,
 				C4D1E2F52F0652E300B80003 /* OpenRouterWebSearchTests.swift */,
+				C4D1E2F72F0652E300B80005 /* AimlapiProviderTests.swift */,
 				C4D1E2F32F0652E300B80001 /* SSEStreamParserTests.swift */,
 				765FAE0FCF533B03374B6666 /* UsageTrackingTests.swift */,
 				22C548295A114383F5F6AA48 /* ProviderErrorTests.swift */,
@@ -1248,6 +1251,7 @@
 				4ABDBE6D29F86F5500661B2D /* ModelMetadataFormattingTests.swift in Sources */,
 				C4F1D0A42F5D123400ABCDE3 /* ReasoningEffortIntegrationTests.swift in Sources */,
 				C4D1E2F62F0652E300B80004 /* OpenRouterWebSearchTests.swift in Sources */,
+				C4D1E2F82F0652E300B80006 /* AimlapiProviderTests.swift in Sources */,
 				C4D1E2F42F0652E300B80002 /* SSEStreamParserTests.swift in Sources */,
 				67060AA813806427759B5388 /* UsageTrackingTests.swift in Sources */,
 				4A88BD7C47A0603E17D3F079 /* ProviderErrorTests.swift in Sources */,

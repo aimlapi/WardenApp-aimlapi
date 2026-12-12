@@ -13,6 +13,7 @@ enum ProviderID: String, Codable, CaseIterable, Sendable {
     case deepseek
     case pollinations
     case fireworks
+    case aimlapi
     case ollama
     case lmstudio
 }
@@ -45,6 +46,8 @@ extension ProviderID {
             self = .pollinations
         case "fireworks", "fireworks ai":
             self = .fireworks
+        case "aimlapi", "ai/ml api", "aiml api":
+            self = .aimlapi
         case "ollama":
             self = .ollama
         case "lmstudio", "lm studio":
@@ -81,7 +84,7 @@ struct ProviderAttachmentCapabilities: Sendable {
                 supportsNativeFileInputs: true
             )
 
-        case .deepseek, .fireworks, .gemini, .lmstudio, .openrouter, .pollinations, .xai:
+        case .aimlapi, .deepseek, .fireworks, .gemini, .lmstudio, .openrouter, .pollinations, .xai:
             return ProviderAttachmentCapabilities(
                 providerID: providerID,
                 supportsImageInputs: true,

@@ -40,6 +40,8 @@ class ModelMetadataFetcherFactory {
             return GenericMetadataFetcher(provider: "pollinations")
         case .fireworks:
             return FireworksMetadataFetcher()
+        case .aimlapi:
+            return GenericMetadataFetcher(provider: "aimlapi")
         case .ollama, .lmstudio:
             return LocalModelMetadataFetcher()
         case nil:

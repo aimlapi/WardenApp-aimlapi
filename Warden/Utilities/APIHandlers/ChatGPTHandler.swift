@@ -8,6 +8,7 @@ private struct ChatGPTModelsResponse: Codable {
 
 private struct ChatGPTModel: Codable {
     let id: String
+    var type: String? = nil
 }
 
 class ChatGPTHandler: BaseAPIHandler {
@@ -42,6 +43,11 @@ class ChatGPTHandler: BaseAPIHandler {
                 }
 
                 let gptResponse = try JSONDecoder().decode(ChatGPTModelsResponse.self, from: responseData)
+
+                if ProviderID(normalizing: name) == .aimlapi {
+                    return Self.aimlapiChatModelIDs(gptResponse.data.map { (id: $0.id, type: $0.type) })
+                        .map { AIModel(id: $0) }
+                }
 
                 return gptResponse.data.map { AIModel(id: $0.id) }
 
@@ -588,6 +594,18 @@ extension ChatGPTHandler {
             return false
         default:
             return true
+        }
+    }
+
+    /// AI/ML API lists every model kind (chat, image, video, speech, embeddings) in `/v1/models`, one entry per
+    /// endpoint type. Only entries served by `/chat/completions` can be used here.
+    static let aimlapiChatCompletionsType = "openai/chat-completions"
+
+    static func aimlapiChatModelIDs(_ models: [(id: String, type: String?)]) -> [String] {
+        var seen = Set<String>()
+        return models.compactMap { model in
+            guard model.type == aimlapiChatCompletionsType, seen.insert(model.id).inserted else { return nil }
+            return model.id
         }
     }
 

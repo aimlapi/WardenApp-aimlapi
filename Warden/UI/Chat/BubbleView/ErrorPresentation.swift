@@ -364,6 +364,7 @@ struct ErrorPresentation: Equatable {
         "mistral": "Mistral",
         "perplexity": "Perplexity",
         "openrouter": "OpenRouter",
+        "aimlapi": "AI/ML API",
         "ollama": "Ollama",
         "lmstudio": "LM Studio",
         "groq": "Groq",

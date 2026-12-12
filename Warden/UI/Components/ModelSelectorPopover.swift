@@ -554,6 +554,7 @@ struct ModelSelectorList: View {
             "pollinations": "Pollinations AI",
             "groq": "Groq",
             "openrouter": "OpenRouter",
+            "aimlapi": "AI/ML API",
             "ollama": "Ollama",
             "mistral": "Mistral",
         ]

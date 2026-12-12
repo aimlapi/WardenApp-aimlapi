@@ -394,6 +394,7 @@ extension ModelMetadata {
             "groq": "GROQ",
             "ollama": "OLLAMA",
             "openrouter": "OPENROUTER",
+            "aimlapi": "AI/ML API",
             "lmstudio": "LMSTUDIO",
             "claude": "ANTHROPIC",
         ]
